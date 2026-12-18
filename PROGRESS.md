@@ -46,3 +46,9 @@
   - `AcademyModule` actualizado para mostrar los 5 niveles completos sin prefijo duplicado `Nivel X:`.
   - KPI de Hodgkin-Huxley ajustados para evitar saltos de línea de la unidad `mV`.
   - Sustitución de `.catch(() => {})` silenciosos en `useNeuroStore.ts` por registro explícito de errores IndexedDB.
+
+### 5. Publicación y verificación en vivo (Fase 25)
+- Optimización de `manualChunks` (`vendor-react`), excluyendo `vendor-three` y `brain.glb` del `modulepreload` inicial (`287,94 KiB gzip` totales de JS inicial).
+- Commit inicial y push a `main` (`176` archivos); eliminación de `src/assets/hero.png` y `src/assets/vite.svg`.
+- Activación de GitHub Pages (`build_type: workflow`, HTTPS forzado) y ejecución exitosa del workflow `Compilar y desplegar NEURO X en GitHub Pages` (run `50322903571`: `build` 33 s, `deploy` 10 s).
+- Verificación en vivo de `https://mateojacomeadmision2026-ai.github.io/neuro-x/`: HTTP 200 en todos los recursos clave (`brain.glb`, `draco_decoder.wasm`, `sw.js`, `manifest.webmanifest`, cortes RM/TC e histología), render inicial `1.061 ms`, recarga de rutas hash, persistencia IndexedDB, navegación offline con Service Worker (`/glossary` → `500 resultados`), redirección `404.html` sin SW y `0` errores HTTP/consola.

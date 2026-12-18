@@ -86,7 +86,7 @@ npm run test:e2e     # Pruebas E2E, 10 viewports y modo offline (Playwright)
 
 El flujo [.github/workflows/deploy.yml](./.github/workflows/deploy.yml) ejecuta `npm ci`, `npm run lint && npm run typecheck`, `npm test`, `npm run build` y publica `./dist` mediante `actions/upload-pages-artifact` y `actions/deploy-pages` en cada push a `main`.
 
-- **Enlace público:** pendiente de verificación final en GitHub Pages (ver [DEPLOYMENT.md](./DEPLOYMENT.md)).
+- **URL pública verificada:** https://mateojacomeadmision2026-ai.github.io/neuro-x/ (desplegada desde `main` con HTTPS forzado; ver [DEPLOYMENT.md](./DEPLOYMENT.md)).
 
 ---
 

@@ -4,17 +4,18 @@
 - **Versión:** `1.0.0-partial`
 - **Clasificación:** Versión funcional parcial respecto a las metas editoriales máximas de la Directiva v2.0 (30/30 módulos principales y 10 hubs transversales implementados; 4 corpus editoriales en entrega base sin relleno).
 - **Repositorio:** `https://github.com/mateojacomeadmision2026-ai/neuro-x` (rama `main`)
-- **Última fase completada:** Fase 24 — Corrección integral (auditoría visual, caché PWA, inventario real y verificación E2E).
-- **Fase actual:** Fase 25 — Publicación y verificación en GitHub Pages.
-- **Última tarea ejecutada:** Optimización de `manualChunks` (`vendor-react`), recompilación (`1,90 s`), `npm run test:e2e` (`3/3` pasadas) y redacción de `TEST_REPORT.md`, `PROGRESS.md` y `README.md`.
-- **Siguiente acción concreta:** Realizar el commit inicial en `main`, hacer push al remoto `origin`, habilitar GitHub Pages (`build_type: workflow`), supervisar `.github/workflows/deploy.yml` y verificar la URL pública en vivo.
+- **Última fase completada:** Fase 25 — Publicación y verificación en GitHub Pages (run `50322903571`).
+- **Fase actual:** Mantenimiento / expansión editorial futura (`1.0.0-partial` publicada y verificada).
+- **Última tarea ejecutada:** Push inicial a `main`, activación de GitHub Pages (`build_type: workflow`), despliegue exitoso y verificación en vivo de la URL pública (HTTP 200, 3D/Draco, RM, persistencia IndexedDB, Service Worker offline y redirección 404).
+- **Siguiente acción concreta:** Expandir los cuatro corpus editoriales pendientes (`TASKS.md`) y ejecutar pruebas físicas en iPad 11" (A16) con Safari iPadOS.
 
 ## Estado de compilación y pruebas
 - **Lint (`npm run lint`):** 0 errores, 20 advertencias (`oxlint src`).
 - **Tipos (`npm run typecheck`):** 0 errores (`tsc -b`, TypeScript ~7.0.2 estricto).
 - **Pruebas unitarias e integración (`npm test`):** 2/2 archivos, 19/19 pasadas (Vitest).
 - **Compilación (`npm run build`):** OK en `1,90 s`. `dist/` = `12.290.543 bytes` (`13M` en disco). Precaché PWA = `99` entradas (`4.614,65 KiB`). JS inicial en `index.html` = `287,94 KiB gzip` (objetivo `< 500 KB`).
-- **E2E / responsive / offline (`npm run test:e2e`):** 3/3 pasadas (`57,0 s`, Chrome headless + SwiftShader). Render inicial: `738 ms`; carga/decodificación `brain.glb`: `3.460 ms`; `0` HTTP `>= 400`; `0` errores críticos de consola; `10/10` viewports sin desbordamiento horizontal; modo offline con Service Worker verificado en `/#/glossary`.
+- **E2E / responsive / offline (`npm run test:e2e`):** 3/3 pasadas (`57,0 s`, Chrome headless + SwiftShader). Render inicial local: `738 ms`; carga/decodificación `brain.glb`: `3.460 ms`; `0` HTTP `>= 400`; `0` errores críticos de consola; `10/10` viewports sin desbordamiento horizontal; modo offline con Service Worker verificado en `/#/glossary`.
+- **Verificación en vivo (GitHub Pages):** Render inicial `1.061 ms`; `models/brain.glb`, `draco_decoder.wasm` y cortes RM `HTTP 200`; recarga de ruta hash y persistencia IndexedDB OK; Service Worker activo y navegación offline a `/#/glossary` (`500 resultados`) OK; redirección `404.html` (`/neuro-x/atlas` → `/neuro-x/#/atlas`) OK en sesión sin SW; `0` errores HTTP `>= 400` y `0` errores de consola.
 - **Auditoría de dependencias:** `0` vulnerabilidades en producción (`npm audit --omit=dev`); `4` moderadas en cadena transitiva de compilación `vite-plugin-pwa → workbox-build → glob → minimatch`.
 
 ## Dependencias principales instaladas
@@ -22,7 +23,7 @@
 - **Desarrollo:** `vite@8.4.3`, `typescript@~7.0.2`, `vite-plugin-pwa@2.0.0`, `vitest@5.1.2`, `@playwright/test@1.66.1`, `oxlint@1.97.0`, `prettier@3.10.3`, `jsdom@31.3.0`, `fake-indexeddb@6.2.9`, `@testing-library/react@16.3.3`, `@testing-library/jest-dom@8.0.0`.
 
 ## Estado de publicación
-- **Pendiente de push y despliegue inicial** en GitHub Pages (`mateojacomeadmision2026-ai/neuro-x`).
+- **Publicada y verificada en vivo:** `https://mateojacomeadmision2026-ai.github.io/neuro-x/` (GitHub Pages `build_type: workflow`, HTTPS forzado, workflow run `50322903571`).
 
 ## Archivos clave creados/modificados
 - Configuración: `package.json`, `package-lock.json`, `vite.config.ts`, `vitest.config.ts`, `playwright.config.ts`, `tsconfig.app.json`, `index.html`, `public/404.html`, `.github/workflows/deploy.yml`, `.gitignore`, `.prettierrc`, `.oxlintrc.json`.

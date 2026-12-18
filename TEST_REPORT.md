@@ -101,3 +101,19 @@ Se inspeccionaron visualmente 15 capturas generadas en `e2e-shots/` (directorio 
 9. Desbordamiento transitorio de `179 px` al redimensionar a `375 × 667` por `transition: margin-left` y `1fr` → desactivada transición en `<= 1024 px` y usado `minmax(0, 1fr)`.
 10. Desalineación de nombres de caché entre Workbox y `DownloadsModule` → unificados (`neurox-models-v1`, `neurox-imaging-v1`, `neurox-histology-v1`).
 11. `vendor-three` precargado en `index.html` → separado `vendor-react` para excluir Three.js del arranque inicial.
+
+---
+
+## 5. Verificación en vivo sobre GitHub Pages
+
+- **URL:** `https://mateojacomeadmision2026-ai.github.io/neuro-x/` (HTTPS forzado, `build_type: workflow`, workflow run `50322903571`: `build` 33 s, `deploy` 10 s).
+- **Respuestas HTTP (`curl`):** `HTTP 200` en `/`, `/index.html`, `/manifest.webmanifest` (619 B), `/sw.js` (7.493 B), `/models/brain.glb` (4.650.816 B), `/draco/draco_decoder.wasm` (192.420 B), `/imaging/t1-axial-1.webp` (6.564 B), `/images/histology/purkinje-cajal.webp` (67.692 B) y `/404.html` (777 B).
+- **Smoke test Chrome headless contra producción:**
+  - Render inicial (`NEURO X` visible): **1.061 ms**.
+  - Atlas 3D (`/#/atlas`): `models/brain.glb` `HTTP 200`, `draco_decoder.wasm` `HTTP 200`, decodificación completada.
+  - Neurorradiología (`/#/neuroradiology`): corte RM real `HTTP 200` y recarga de ruta hash exitosa.
+  - Persistencia IndexedDB tras `page.reload()` en `/#/academy`: **OK**.
+  - Service Worker activo (`swReady: true`) y navegación offline a `/#/glossary` (`500 resultados`): **OK**.
+  - Redirección `404.html` (`/neuro-x/atlas` → `/neuro-x/#/atlas`) en sesión nueva sin SW: **OK**. *(Con SW activo, Workbox `navigateFallback: 'index.html'` intercepta rutas planas sin hash.)*
+  - Peticiones HTTP fallidas (`>= 400`, excluyendo `favicon.ico`): **0**.
+  - Errores de consola / `pageerror`: **0**.

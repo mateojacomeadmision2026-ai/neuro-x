@@ -24,4 +24,4 @@
 | 19 | PWA, Service Worker y centro de descargas offline | Completada |
 | 20 | Perfiles gráficos (`AUTO/ECO/BALANCED/ULTRA`) y optimización | Completada |
 | 21–24 | Auditoría científica, pruebas, auditoría visual y corrección integral | Completada |
-| 25 | Publicación y verificación en GitHub Pages | En curso |
+| 25 | Publicación y verificación en GitHub Pages | Completada |
