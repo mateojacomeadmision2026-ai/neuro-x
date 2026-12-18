@@ -1,0 +1,317 @@
+[
+  {
+    "series": "t1-axial",
+    "slice": 1,
+    "file": "t1-axial-1.webp",
+    "title": "File:MRI Brain T1 Axial (13).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Axial_(13).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-axial",
+    "slice": 2,
+    "file": "t1-axial-2.webp",
+    "title": "File:MRI Brain T1 Axial (16).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Axial_(16).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-axial",
+    "slice": 3,
+    "file": "t1-axial-3.webp",
+    "title": "File:MRI Brain T1 Axial (19).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Axial_(19).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-axial",
+    "slice": 4,
+    "file": "t1-axial-4.webp",
+    "title": "File:MRI Brain T1 Axial (21).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Axial_(21).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-axial",
+    "slice": 5,
+    "file": "t1-axial-5.webp",
+    "title": "File:MRI Brain T1 Axial (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Axial_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-axial",
+    "slice": 1,
+    "file": "t2-axial-1.webp",
+    "title": "File:MRI Brain T2 Axial (13).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Axial_(13).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-axial",
+    "slice": 2,
+    "file": "t2-axial-2.webp",
+    "title": "File:MRI Brain T2 Axial (16).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Axial_(16).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-axial",
+    "slice": 3,
+    "file": "t2-axial-3.webp",
+    "title": "File:MRI Brain T2 Axial (19).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Axial_(19).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-axial",
+    "slice": 4,
+    "file": "t2-axial-4.webp",
+    "title": "File:MRI Brain T2 Axial (21).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Axial_(21).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-axial",
+    "slice": 5,
+    "file": "t2-axial-5.webp",
+    "title": "File:MRI Brain T2 Axial (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Axial_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "flair-axial",
+    "slice": 1,
+    "file": "flair-axial-1.webp",
+    "title": "File:Mri Brain Flair Axial (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mri_Brain_Flair_Axial_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "flair-axial",
+    "slice": 2,
+    "file": "flair-axial-2.webp",
+    "title": "File:Mri Brain Flair Axial (8).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mri_Brain_Flair_Axial_(8).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "flair-axial",
+    "slice": 3,
+    "file": "flair-axial-3.webp",
+    "title": "File:Mri Brain Flair Axial (11).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mri_Brain_Flair_Axial_(11).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "flair-axial",
+    "slice": 4,
+    "file": "flair-axial-4.webp",
+    "title": "File:Mri Brain Flair Axial (14).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mri_Brain_Flair_Axial_(14).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "flair-axial",
+    "slice": 5,
+    "file": "flair-axial-5.webp",
+    "title": "File:Mri Brain Flair Axial (17).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mri_Brain_Flair_Axial_(17).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "dwi-axial",
+    "slice": 1,
+    "file": "dwi-axial-1.webp",
+    "title": "File:MRI Brain DWI Axial (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_DWI_Axial_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "dwi-axial",
+    "slice": 2,
+    "file": "dwi-axial-2.webp",
+    "title": "File:MRI Brain DWI Axial (8).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_DWI_Axial_(8).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "dwi-axial",
+    "slice": 3,
+    "file": "dwi-axial-3.webp",
+    "title": "File:MRI Brain DWI Axial (11).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_DWI_Axial_(11).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "dwi-axial",
+    "slice": 4,
+    "file": "dwi-axial-4.webp",
+    "title": "File:MRI Brain DWI Axial (14).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_DWI_Axial_(14).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "dwi-axial",
+    "slice": 5,
+    "file": "dwi-axial-5.webp",
+    "title": "File:MRI Brain DWI Axial (17).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_DWI_Axial_(17).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-sag",
+    "slice": 1,
+    "file": "t1-sag-1.webp",
+    "title": "File:MRI Brain T1 Sag (13).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Sag_(13).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-sag",
+    "slice": 2,
+    "file": "t1-sag-2.webp",
+    "title": "File:MRI Brain T1 Sag (16).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Sag_(16).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-sag",
+    "slice": 3,
+    "file": "t1-sag-3.webp",
+    "title": "File:MRI Brain T1 Sag (19).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Sag_(19).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-sag",
+    "slice": 4,
+    "file": "t1-sag-4.webp",
+    "title": "File:MRI Brain T1 Sag (21).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Sag_(21).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t1-sag",
+    "slice": 5,
+    "file": "t1-sag-5.webp",
+    "title": "File:MRI Brain T1 Sag (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T1_Sag_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-cor",
+    "slice": 1,
+    "file": "t2-cor-1.webp",
+    "title": "File:MRI Brain T2 Cor (5).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Cor_(5).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-cor",
+    "slice": 2,
+    "file": "t2-cor-2.webp",
+    "title": "File:MRI Brain T2 Cor (8).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Cor_(8).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-cor",
+    "slice": 3,
+    "file": "t2-cor-3.webp",
+    "title": "File:MRI Brain T2 Cor (11).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Cor_(11).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-cor",
+    "slice": 4,
+    "file": "t2-cor-4.webp",
+    "title": "File:MRI Brain T2 Cor (14).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Cor_(14).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "t2-cor",
+    "slice": 5,
+    "file": "t2-cor-5.webp",
+    "title": "File:MRI Brain T2 Cor (17).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MRI_Brain_T2_Cor_(17).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "511KeV"
+  },
+  {
+    "series": "ct-axial",
+    "slice": 1,
+    "file": "ct-axial-1.webp",
+    "title": "File:CT of a normal brain, axial 8.png",
+    "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_brain,_axial_8.png",
+    "license": "CC0",
+    "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication."
+  },
+  {
+    "series": "ct-axial",
+    "slice": 2,
+    "file": "ct-axial-2.webp",
+    "title": "File:CT of a normal brain, axial 14.png",
+    "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_brain,_axial_14.png",
+    "license": "CC0",
+    "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication."
+  },
+  {
+    "series": "ct-axial",
+    "slice": 3,
+    "file": "ct-axial-3.webp",
+    "title": "File:CT of a normal brain, axial 20.png",
+    "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_brain,_axial_20.png",
+    "license": "CC0",
+    "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication."
+  },
+  {
+    "series": "ct-axial",
+    "slice": 4,
+    "file": "ct-axial-4.webp",
+    "title": "File:CT of a normal brain, axial 26.png",
+    "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_brain,_axial_26.png",
+    "license": "CC0",
+    "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication."
+  },
+  {
+    "series": "ct-axial",
+    "slice": 5,
+    "file": "ct-axial-5.webp",
+    "title": "File:CT of a normal brain, axial 32.png",
+    "page": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_brain,_axial_32.png",
+    "license": "CC0",
+    "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication."
+  }
+]

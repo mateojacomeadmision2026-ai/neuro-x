@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-12-18T03:19:15.864Z",
+  "version": "1.0.0-partial",
+  "classification": "Versión funcional parcial respecto a metas editoriales máximas v2.0 (30/30 módulos principales implementados; sin contenido duplicado).",
+  "metrics": {
+    "coreModules": {
+      "actual": 30,
+      "target": 30
+    },
+    "transversalHubs": {
+      "actual": 10
+    },
+    "anatomyStructures3D": {
+      "actual": 437,
+      "target": 300
+    },
+    "cranialNerves": {
+      "actual": 12,
+      "target": 12
+    },
+    "spinalNerves": {
+      "actual": 31,
+      "target": 31
+    },
+    "neurochemicals": {
+      "actual": 18,
+      "target": 18
+    },
+    "drugClasses": {
+      "actual": 12,
+      "target": 12
+    },
+    "neuralPathways": {
+      "actual": 30,
+      "target": 30
+    },
+    "physiologicalMechanisms": {
+      "actual": 50,
+      "target": 50
+    },
+    "mindTopics": {
+      "actual": 31,
+      "target": 31
+    },
+    "cognitiveExperiments": {
+      "actual": 20,
+      "target": 20
+    },
+    "interactiveSimulators": {
+      "actual": 34,
+      "target": 25,
+      "note": "Suma de simulatorCount en moduleRegistry.ts (coincide con SourcesModule.tsx; incluye simuladores matemáticos, visores 3D/imagen e interactivos)."
+    },
+    "academicLevels": {
+      "actual": 5,
+      "target": 5
+    },
+    "pathologies": {
+      "actual": 100,
+      "target": 100
+    },
+    "glossaryTerms": {
+      "actual": 500,
+      "target": 500
+    },
+    "lessons": {
+      "actual": 25,
+      "target": 250,
+      "remaining": 225
+    },
+    "clinicalCases": {
+      "actual": 15,
+      "target": 60,
+      "remaining": 45
+    },
+    "questions": {
+      "actual": 96,
+      "target": 1500,
+      "remaining": 1404
+    },
+    "flashcards": {
+      "actual": 120,
+      "target": 1000,
+      "remaining": 880
+    },
+    "verifiedReferences": {
+      "actual": 43
+    },
+    "realRadiologySlices": {
+      "actual": 35
+    },
+    "documentedHistologyImages": {
+      "actual": 5
+    },
+    "totalHistologySlides": {
+      "actual": 15
+    }
+  }
+}

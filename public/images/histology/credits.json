@@ -1,0 +1,42 @@
+[
+  {
+    "id": "astrocyte-fluor",
+    "file": "images/histology/astrocyte-fluor.webp",
+    "title": "File:Neuronal differentiation of human astrocytes through induced NGN2 expression (in vitro).png",
+    "page": "https://commons.wikimedia.org/wiki/File:Neuronal_differentiation_of_human_astrocytes_through_induced_NGN2_expression_(in_vitro).png",
+    "license": "CC BY-SA 4.0",
+    "artist": "KercikuL"
+  },
+  {
+    "id": "purkinje-cajal",
+    "file": "images/histology/purkinje-cajal.webp",
+    "title": "File:PurkinjeCell.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg",
+    "license": "Public domain",
+    "artist": ""
+  },
+  {
+    "id": "hippocampus-cajal",
+    "file": "images/histology/hippocampus-cajal.webp",
+    "title": "File:CajalHippocampus.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:CajalHippocampus.jpeg",
+    "license": "Public domain",
+    "artist": ""
+  },
+  {
+    "id": "cortex-cajal",
+    "file": "images/histology/cortex-cajal.webp",
+    "title": "File:Cajal cortex drawings.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Cajal_cortex_drawings.png",
+    "license": "Public domain",
+    "artist": "User:Looie496 created file, Santiago Ramon y Cajal created artwork"
+  },
+  {
+    "id": "neuron-multipolar",
+    "file": "images/histology/neuron-multipolar.webp",
+    "title": "File:Blausen 0657 MultipolarNeuron.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Blausen_0657_MultipolarNeuron.png",
+    "license": "CC BY 3.0",
+    "artist": "BruceBlaus"
+  }
+]
